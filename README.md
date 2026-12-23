@@ -19,7 +19,7 @@
   </picture>
 </div>
 
-### Open Source · [All Merged PRs →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amayankcodes-dev+-user%3Amayankcodes-dev&type=pullrequests)
+<h3>Open Source <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amayankcodes-dev+-user%3Amayankcodes-dev&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="./merged-prs-dark.svg" /><img align="right" src="./merged-prs-light.svg" height="24" alt="All Merged PRs →" /></picture></a></h3>
 
 - Credited in **AWS Powertools (Python)** [`v3.42.1`](https://github.com/aws-powertools/powertools-lambda-python/releases/tag/v3.42.1) for spotting ([#8958](https://github.com/aws-powertools/powertools-lambda-python/issues/8958)) & fixing ([#8959](https://github.com/aws-powertools/powertools-lambda-python/pull/8959)) a context leak
 - **Cloud & Serverless:** `aws-powertools`, `aws-cdk-cli`, `jsii-compiler`
