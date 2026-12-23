@@ -8,7 +8,7 @@
 ### About
 
 - Backends & dev tools in **Java**, **TypeScript**, and **Python**
-- **750+ DSA** across **LeetCode**, **CodeChef** (★★★), and **GFG**
+- **750+ DSA** across **LeetCode**, **CodeChef** (<img src="./stars.svg" height="13" alt="★★★" />), and **GFG**
 - Maintainer of `flight-shield` (singleflight & cache-stampede protection on npm)
 - **2× SDE Intern** in **MedTech** & **EdTech** (`30k+` users)
 
