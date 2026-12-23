@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./name-dark.svg" />
-    <img src="./name-light.svg" alt="Mayank Singh" width="880" />
+    <source media="(prefers-color-scheme: dark)" srcset="./winter-name-dark.svg" />
+    <img src="./winter-name-light.svg" alt="Mayank Singh" width="880" />
   </picture>
 </div>
 
