@@ -1,40 +1,52 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./name-dark.svg" />
-    <img src="./name-light.svg" alt="Mayank Singh — Backend & Systems Engineer" width="800" />
+    <img src="./name-light.svg" alt="Mayank Singh" width="880" />
   </picture>
 </div>
 
----
-
 ### About
 
-- Building fault-tolerant backends and dev tooling in **Java**, **TypeScript**, and **Python**
-- **750+ DSA** across [LeetCode](https://leetcode.com/u/mayankcodes-dev/), **CodeChef** (`3★ · Global Rank 39`), and **GFG** ([Codolio](https://codolio.com/profile/mayankcodes-dev))
-- Maintainer of [`flight-shield`](https://github.com/mayankcodes-dev/flight-shield) — zero-dependency singleflight & cache-stampede protection on npm (`2,000+` downloads)
-- **2× SDE Intern** across **MedTech** & **EdTech** — multi-tenant clinical workflows & platforms scaled for `30,000+` users
+- Backend systems & dev tools in **Java**, **TypeScript**, and **Python**
+- **750+ DSA** across **LeetCode**, **CodeChef** (`3★`), and **GFG**
+- Maintainer of `flight-shield` (singleflight & cache-stampede protection on npm)
+- **2× SDE Intern** in **MedTech** & **EdTech** (`30k+` users)
 
----
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./snow-divider-dark.svg" />
+    <img src="./snow-divider-light.svg" alt="" width="880" />
+  </picture>
+</div>
 
 ### Open Source
 
-- **AWS Powertools (Python)** — credited in [`v3.42.1`](https://github.com/aws-powertools/powertools-lambda-python/releases/tag/v3.42.1) for spotting ([#8958](https://github.com/aws-powertools/powertools-lambda-python/issues/8958)) & fixing ([#8959](https://github.com/aws-powertools/powertools-lambda-python/pull/8959)) an `AppSyncEventsResolver` context leak
-- **Cloud & Serverless** (`aws-powertools`, `aws-cdk-cli`, `jsii-compiler`) — idempotency, event handlers, CLI fixes
-- **API Registries & Specs** (`Apicurio/apicurio-registry`, `asyncapi/asyncapi-react`, `json-schema-org`) — SQL dialects, import liveness, spec tooling
-- **AI Agents & JVM** (`strands-agents/*`, `jenkinsci/*`, `TheAlgorithms/Java`) — eval tracing, SpotBugs/null-safety, `SparseTable` & `QuickSelect`
+- Credited in **AWS Powertools (Python)** [`v3.42.1`](https://github.com/aws-powertools/powertools-lambda-python/releases/tag/v3.42.1) for spotting ([#8958](https://github.com/aws-powertools/powertools-lambda-python/issues/8958)) & fixing ([#8959](https://github.com/aws-powertools/powertools-lambda-python/pull/8959)) a context-leak bug
+- **Cloud & Serverless:** `aws-powertools`, `aws-cdk-cli`, `jsii-compiler`
+- **APIs & Registries:** `Apicurio/apicurio-registry`, `asyncapi/asyncapi-react`, `json-schema-org`
+- **Agents & JVM:** `strands-agents`, `jenkinsci/*`, `TheAlgorithms/Java` ([merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amayankcodes-dev+-user%3Amayankcodes-dev&type=pullrequests))
 
-[Merged PRs →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amayankcodes-dev+-user%3Amayankcodes-dev&type=pullrequests)
-
----
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./snow-divider-dark.svg" />
+    <img src="./snow-divider-light.svg" alt="" width="880" />
+  </picture>
+</div>
 
 ### Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,ts,js,py,c,react,nextjs,nodejs,express,fastapi,postgres,mongodb,mysql,redis,aws,docker,kubernetes,jenkins,githubactions,git&perline=10" alt="Tech Stack" />
-</p>
-
----
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mayankcodes-dev&label=Profile+Views&color=238636&style=flat-square&base=12375" alt="Profile Views" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,ts,js,py,c,react,nextjs,tailwind,threejs,nodejs,express,fastapi,graphql,prisma,postgres,mongodb,mysql,redis,supabase,kafka,aws,docker,kubernetes,jenkins,githubactions,maven,nginx,linux,git,jest&perline=15&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=java,ts,js,py,c,react,nextjs,tailwind,threejs,nodejs,express,fastapi,graphql,prisma,postgres,mongodb,mysql,redis,supabase,kafka,aws,docker,kubernetes,jenkins,githubactions,maven,nginx,linux,git,jest&perline=15&theme=light" alt="Tech Stack" />
+  </picture>
 </p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./snow-divider-dark.svg" />
+    <img src="./snow-divider-light.svg" alt="" width="880" />
+  </picture>
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=mayankcodes-dev&label=Profile+Views&color=0284c7&style=flat-square&base=12375" alt="Profile Views" />
+</div>
